@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=League+Spartan:wght@900&display=swap');
+body {
+    margin: 0;
+    background-color:#161616;
+    color:#ffff;
+    font-family: 'League Spartan', sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    text-align: center;
+    transition: opacity 0.8s ease;
+}
+.titulo-neon {
+    font-size:115px;
+    text-shadow: 0 0 20px #ffffff;
+    margin-bottom: 50px;
+}
+p{
+    font-size: 24px;
+    margin-bottom: 30px;
+    color: #cccccc;
+    max-width: 800px;
+}
+button {
+    background-color: #ffffff;
+    color: #161616;
+    border: none;
+    padding: 10px 20px;
+    margin-top: 20px;
+    border-radius: 20px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+footer {
+    position: fixed;
+    bottom: 20px;
+    font-size: 14px;
+    color: #888888;
+}
+button:hover {
+    transform: scale(1.03);
+    box-shadow: 0 0 10px #ffffff;
+}
+html {
+    background-color: #161616;
+}
+.salir {
+    opacity: 0;
+}

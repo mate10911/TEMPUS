@@ -1,0 +1,107 @@
+#bloque-familia {
+    max-width: 560px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+#dato-impacto {
+    font-size: 3rem;
+    margin-bottom: 18px;
+    opacity: 0;
+    filter: blur(16px);
+    transform: translateY(16px);
+    animation: entrarLento 2.4s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+#bajada-1 {
+    opacity: 0;
+    filter: blur(10px);
+    transform: translateY(12px);
+    animation: entrarLento 2s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    animation-delay: 2.2s;
+    margin-bottom: 24px;
+}
+
+#contraste-numeros {
+    display: flex;
+    justify-content: center;
+    gap: 32px;
+    margin: 22px 0 24px;
+    padding: 18px 12px;
+    border-top: 1px solid rgba(255, 255, 255, 0.14);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+    opacity: 0;
+    filter: blur(10px);
+    transform: translateY(12px);
+    animation: entrarLento 2s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    animation-delay: 3.8s;
+}
+
+.dato-par {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.cifra-par {
+    font-size: 1.85rem;
+    font-weight: 600;
+}
+
+.etiqueta-par {
+    font-size: 0.85rem;
+    opacity: 0.75;
+    margin-top: 4px;
+}
+
+#bajada-2 {
+    opacity: 0;
+    filter: blur(10px);
+    transform: translateY(12px);
+    animation: entrarLento 2s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    animation-delay: 5.4s;
+    margin-bottom: 22px;
+    opacity: 0;
+}
+
+#cierre-seco {
+    opacity: 0;
+    filter: blur(8px);
+    transform: translateY(10px);
+    animation: entrarLento 1.9s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    animation-delay: 7.2s;
+    margin-top: 26px;
+    font-weight: 500;
+    letter-spacing: 0.01em;
+}
+
+#btn-reiniciar {
+    opacity: 0;
+    margin-top: 28px;
+    animation: aparecerBoton 1.5s ease forwards;
+    animation-delay: 8.8s;
+}
+
+@keyframes entrarLento {
+    0% {
+        opacity: 0;
+        filter: blur(14px);
+        transform: translateY(14px);
+    }
+    100% {
+        opacity: 1;
+        filter: blur(0px);
+        transform: translateY(0);
+    }
+}
+
+@keyframes aparecerBoton {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tempus</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="app.css">
+    <link rel="stylesheet" href="vida.css">
+</head>
+<body>
+    <main>
+        <div id="fase-previa">
+            <p id="frase-previa-1">Cerrás la pantalla y a los diez segundos la volvés a abrir sin saber por qué.</p>
+            <p id="frase-previa-2">No estás descansando. Estás dejando pasar las horas.</p>
+            <button id="btn-ver-golpe">Continuar</button>
+        </div>
+
+        <div id="fase-golpe" class="oculto">
+            <p class="etiqueta-vida">Si seguís así hasta los 80 años:</p>
+            <h1 id="dato-vida-principal"></h1>
+            <p id="dato-vida-bajada"></p>
+            <p id="dato-vida-incomodo">Son años enteros de tu vida que no van a volver.</p>
+            <button id="btn-seguir-reflexion">Continuar</button>
+        </div>
+    </main>
+
+    <script src="vida.js"></script>
+</body>
+</html>

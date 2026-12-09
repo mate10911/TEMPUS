@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tempus</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="app.css">
+    <link rel="stylesheet" href="pregunta.css">
+</head>
+<body>
+    <main>
+        <div id="bloque-pregunta" class="entrada-suave">
+            <h1 id="titulo-pregunta" class="pieza-caida"></h1>
+            <p class="subtitulo pieza-caida">Elegí una opción:</p>
+
+            <div id="opciones">
+                <button class="opcion-falsa pieza-caida" id="op-1"></button>
+                <button class="opcion-falsa pieza-caida" id="op-2"></button>
+                <button class="opcion-falsa pieza-caida" id="op-3"></button>
+            </div>
+        </div>
+
+        <div id="bloque-previo" class="oculto">
+            <h2 id="mensaje-ninguna">Ninguna era correcta.</h2>
+            <p id="mensaje-listo">¿Estás listo para saber cuánto tiempo llevás en verdad?</p>
+            <button id="btn-proseguir">Proseguir</button>
+        </div>
+
+        <div id="bloque-real" class="oculto">
+            <p class="etiqueta-real">Tiempo total frente a una pantalla:</p>
+            <h2 id="dato-real-principal"></h2>
+            <p id="dato-real-detalle"></p>
+            <button id="btn-continuar-familia">Continuar</button>
+        </div>
+    </main>
+
+    <script src="pregunta.js"></script>
+</body>
+</html>
