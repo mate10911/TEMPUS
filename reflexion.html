@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tempus</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="app.css">
+    <link rel="stylesheet" href="reflexion.css">
+</head>
+<body>
+    <main>
+        <div id="paso-1" class="paso entrada-lenta">
+            <h1>Es demasiado tiempo.</h1>
+            <button id="btn-paso-1">Continuar</button>
+        </div>
+
+        <div id="paso-2" class="paso oculto">
+            <h2>¿Sos consciente de cuánto tiempo es eso en verdad?</h2>
+            <div class="grupo-botones">
+                <button id="btn-si">Sí</button>
+                <button id="btn-no">No</button>
+            </div>
+        </div>
+
+        <div id="paso-3" class="paso oculto">
+            <h2 id="texto-respuesta"></h2>
+            <button id="btn-hacia-familia">Continuar</button>
+        </div>
+    </main>
+
+    <script src="reflexion.js"></script>
+</body>
+</html>

@@ -1,0 +1,140 @@
+.entrada-suave {
+    animation: aparecerSuave 0.8s ease forwards;
+}
+
+@keyframes aparecerSuave {
+    from {
+        opacity: 0;
+        transform: translateY(18px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.opcion-falsa {
+    transition: background-color 0.35s ease, border-color 0.35s ease, color 0.35s ease, transform 0.25s ease, box-shadow 0.35s ease;
+}
+
+.opcion-falsa.incorrecta {
+    background-color: rgba(239, 68, 68, 0.22) !important;
+    border-color: #ef4444 !important;
+    color: #fca5a5 !important;
+    box-shadow: 0 0 22px rgba(239, 68, 68, 0.4);
+    transform: scale(1.02);
+}
+
+.desmoronar {
+    pointer-events: none;
+}
+
+.desmoronar .pieza-caida {
+    animation: caerPieza 0.85s cubic-bezier(0.36, 0.07, 0.19, 0.97) forwards;
+}
+
+.desmoronar .pieza-caida:nth-child(2) {
+    animation-delay: 0.06s;
+}
+
+.desmoronar #opciones .pieza-caida:nth-child(1) {
+    animation-delay: 0.12s;
+}
+
+.desmoronar #opciones .pieza-caida:nth-child(2) {
+    animation-delay: 0.2s;
+}
+
+.desmoronar #opciones .pieza-caida:nth-child(3) {
+    animation-delay: 0.28s;
+}
+
+@keyframes caerPieza {
+    0% {
+        opacity: 1;
+        filter: blur(0px);
+        transform: translateY(0) scale(1);
+    }
+    25% {
+        opacity: 0.9;
+        transform: translateY(-5px) scale(0.99);
+    }
+    100% {
+        opacity: 0;
+        filter: blur(6px);
+        transform: translateY(75px) scale(0.95);
+    }
+}
+
+.difuminar-salida {
+    animation: difuminarFuera 0.9s ease forwards;
+    pointer-events: none;
+}
+
+@keyframes difuminarFuera {
+    from {
+        opacity: 1;
+        filter: blur(0px);
+        transform: scale(1);
+    }
+    to {
+        opacity: 0;
+        filter: blur(14px);
+        transform: scale(0.97);
+    }
+}
+
+.oculto {
+    display: none;
+    opacity: 0;
+}
+
+.revelar-previo {
+    display: block;
+    animation: aparecerSuave 0.9s ease forwards;
+}
+
+.revelar-real-lento {
+    display: block;
+    animation: aparecerDifuminadoLento 2.4s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes aparecerDifuminadoLento {
+    0% {
+        opacity: 0;
+        filter: blur(18px);
+        transform: translateY(16px) scale(0.98);
+    }
+    45% {
+        opacity: 0.45;
+        filter: blur(9px);
+    }
+    100% {
+        opacity: 1;
+        filter: blur(0px);
+        transform: translateY(0) scale(1);
+    }
+}
+
+#dato-real-principal {
+    font-size: 2.3rem;
+    margin: 14px 0;
+}
+
+#reflexion-padres {
+    margin: 22px auto;
+    padding-top: 16px;
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+    max-width: 520px;
+    line-height: 1.55;
+}
+
+#tiempo-padres-perdido {
+    margin-top: 10px;
+    opacity: 0.9;
+}
+
+#btn-proseguir,
+#btn-reiniciar {
+    margin-top: 18px;
+}
