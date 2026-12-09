@@ -51,3 +51,11 @@ html {
 .salir {
     opacity: 0;
 }
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html, body {
+  max-width: 100%;
+  overflow-x: hidden;
+}
