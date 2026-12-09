@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> TEMPUS </title>
+
+    <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <main>
+        <h1 class="titulo-neon"> TEMPUS </h1>
+        <p>TEMPUS es una página que fue creada con la intención de concientizar a la gente con respecto a su uso del tiempo</p>
+        <div>
+            <a href="app.html" id="btn-continuar">
+                <button> Continuar </button>
+            </a>
+        </div>
+        </main>
+        <footer> un proyecto de @matebotta_ </footer>
+        <script>
+  const enlace = document.getElementById("btn-continuar");
+
+  enlace.addEventListener("click", function(e) {
+    e.preventDefault();
+    document.body.classList.add("salir");
+
+    setTimeout(function() {
+      window.location.href = "app.html";
+    }, 800);
+  });
+</script>
+    </body>
+  
+</html>
