@@ -13,15 +13,15 @@ body {
     transition: opacity 0.8s ease;
 }
 .titulo-neon {
-  font-size: clamp(2.5rem, 12vw, 115px);
-  text-shadow: 0 0 20px #ffffff;
-  margin-bottom: 50px;
+    font-size:115px;
+    text-shadow: 0 0 20px #ffffff;
+    margin-bottom: 50px;
 }
-p {
-  font-size: clamp(1rem, 4vw, 24px);
-  margin-bottom: 30px;
-  color: #cccccc;
-  max-width: 800px;
+p{
+    font-size: 24px;
+    margin-bottom: 30px;
+    color: #cccccc;
+    max-width: 800px;
 }
 button {
     background-color: #ffffff;
@@ -50,12 +50,4 @@ html {
 }
 .salir {
     opacity: 0;
-}
-*, *::before, *::after {
-  box-sizing: border-box;
-}
-
-html, body {
-  max-width: 100%;
-  overflow-x: hidden;
 }

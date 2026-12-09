@@ -1,9 +1,16 @@
 const nombre = localStorage.getItem("nombre") || "vos";
-const edad = Number(localStorage.getItem("edad")) || 1;
+const edad = Number(localStorage.getItem("edad")) || 18;
 const horasPorDia = Number(localStorage.getItem("horas")) || 1;
 
-const totalHoras = horasPorDia * (edad * 365);
-const totalDias = Math.round(totalHoras / 24);
+// Siempre empieza a contar desde los 10 años y acumula hasta la edad actual
+const edadDesde = 10;
+const aniosAcumulados = Math.max(0, edad - edadDesde);
+
+const horasYaGastadas = horasPorDia * (aniosAcumulados * 365);
+const diasYaGastados = Math.round(horasYaGastadas / 24);
+
+const totalHoras = horasYaGastadas;
+const totalDias = diasYaGastados;
 const totalAnos = (totalDias / 365).toFixed(1);
 
 document.getElementById("titulo-pregunta").textContent =

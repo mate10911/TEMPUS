@@ -61,6 +61,6 @@ if (horasPorDia <= 2) {
 document.getElementById("btn-reiniciar").addEventListener("click", function() {
     document.body.classList.add("salir");
     setTimeout(function() {
-        window.location.href = "inicio.html";
+        window.location.href = "index.html";
     }, 800);
 });
